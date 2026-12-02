@@ -1,4 +1,4 @@
-# ☣ The Biohazard Archive (TBA) — Angular
+# The Biohazard Archive (TBA) — Angular
 
 Aplicação web Single Page Application (SPA) desenvolvida em **Angular** e **Tailwind CSS**, dedicada à catalogação enciclopédica de eventos cronológicos, mídias canônicas e dossiês técnicos do universo *Resident Evil*.
 
@@ -6,7 +6,7 @@ O projeto funciona 100% no front-end, consumindo dados estruturados a partir de 
 
 ---
 
-## 🚀 Tecnologias Utilizadas
+## Tecnologias Utilizadas
 
 * **Angular** (Standalone Components, Angular Router, Angular Signals, `FormsModule`)
 * **TypeScript**
@@ -15,7 +15,7 @@ O projeto funciona 100% no front-end, consumindo dados estruturados a partir de 
 
 ---
 
-## 🧭 Rotas da Aplicação
+## Rotas da Aplicação
 
 A navegação entre páginas ocorre sem recarregamento do navegador através do `RouterOutlet` e do menu persistente (`Navbar`):
 
@@ -27,7 +27,7 @@ A navegação entre páginas ocorre sem recarregamento do navegador através do 
 
 ---
 
-## ⚙️ Implementação do CRUD e Mudança de Estado
+## Implementação do CRUD e Mudança de Estado
 
 O controle de dados é centralizado no serviço `TbaService` (`src/app/services/tba.service.ts`), utilizando `signal`, `update` e `set` para refletir mudanças imediatamente na interface:
 
@@ -38,7 +38,7 @@ O controle de dados é centralizado no serviço `TbaService` (`src/app/services/
 
 ---
 
-## 📁 Estrutura do Projeto
+## Estrutura do Projeto
 
 ```text
 src/app/
@@ -61,7 +61,7 @@ src/app/
 
 ---
 
-## 💻 Como Executar Localmente
+## Como Executar Localmente
 
 ### Pré-requisitos
 * [Node.js](https://nodejs.org/) (versão 18 ou superior)
@@ -93,6 +93,6 @@ src/app/
 
 ---
 
-## 👨‍💻 Autor
+## Autor
 
 Desenvolvido por **Augusto Irschlinger Engers** — Curso de Tecnologia em Análise e Desenvolvimento de Sistemas, Instituto Federal do Rio Grande do Sul (IFRS) – Campus Sertão.
