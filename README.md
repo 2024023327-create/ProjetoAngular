@@ -24,7 +24,6 @@ A navegação entre páginas ocorre sem recarregamento do navegador através do 
 | `/lore` | `MenuLore` | Página inicial com apresentação do sistema e marcos históricos da cronologia carregados via JSON. |
 | `/midias` | `Midias` | Catálogo com 4 obras selecionadas (jogos principais e filme CGI), exibindo ano, protagonistas e sinopse. |
 | `/arquivos` | `EdicaoArquivos` | Painel interativo de gerenciamento de dossiês confidenciais com operações completas de CRUD. |
-| `/relatorio` | `Relatorio` | Relatório técnico integrado detalhando o viés da aplicação, arquitetura dos componentes e interface. |
 
 ---
 
@@ -53,7 +52,6 @@ src/app/
 │   ├── edicao-arquivos/          # Tela de cadastro, listagem, edição e exclusão (CRUD)
 │   ├── menu-lore/              # Tela inicial e linha do tempo da lore
 │   ├── midias/                 # Catálogo das 4 mídias selecionadas
-│   └── relatorio/              # Documentação técnica integrada
 ├── services/
 │   └── tba.service.ts          # Gerenciamento de estado reativo (Signals + localStorage)
 ├── app.routes.ts               # Configuração das rotas
