@@ -1,7 +1,7 @@
 import { Routes } from '@angular/router';
-import { HomeLore } from './pages/home-lore/menu-lore';
+import { HomeLore } from './pages/menu-lore/menu-lore';
 import { Midias } from './pages/midias/midias';
-import { EdicaoArquivos } from './pages/crud-arquivos/edicao-arquivos';
+import { EdicaoArquivos } from './pages/edicao-arquivos/edicao-arquivos';
 import { Relatorio } from './pages/relatorio/relatorio';
 
 export const routes: Routes = [
