@@ -1,0 +1,67 @@
+<section
+  class="bg-gradient-to-br from-zinc-900 to-zinc-950 border border-zinc-800 border-l-4 border-l-red-600 rounded-xl p-6 sm:p-8 mb-10 shadow-lg"
+>
+  <span
+    class="inline-block text-xs font-bold uppercase tracking-wider text-red-300 bg-red-600/20 border border-red-600/40 px-2.5 py-1 rounded"
+  >
+    Acesso Autorizado // Banco de Dados Local
+  </span>
+
+  <h1 class="text-2xl sm:text-3xl font-bold text-white mt-3 mb-2">The Biohazard Archive</h1>
+
+  <p class="text-zinc-400 max-w-2xl leading-relaxed">
+    Enciclopédia digital dedicada à catalogação de incidentes bioterroristas, cronologia canônica e
+    registros confidenciais do universo <strong class="text-zinc-200">Resident Evil</strong>.
+  </p>
+
+  <div class="flex flex-wrap gap-3 mt-6">
+    <a
+      routerLink="/arquivos"
+      class="px-4 py-2.5 rounded-lg bg-red-600 hover:bg-red-700 text-white text-sm font-semibold transition"
+    >
+      Gerenciar Arquivos (CRUD)
+    </a>
+    <a
+      routerLink="/midias"
+      class="px-4 py-2.5 rounded-lg border border-zinc-700 hover:border-zinc-500 text-zinc-200 text-sm font-semibold transition"
+    >
+      Ver Catálogo de Mídias
+    </a>
+  </div>
+</section>
+
+<section>
+  <div class="mb-5">
+    <h2 class="text-xl font-bold text-white">Registros Históricos da Lore</h2>
+    <p class="text-sm text-zinc-400">
+      Eventos carregados diretamente de <code class="text-red-400">tba-dados.json</code>.
+    </p>
+  </div>
+
+  <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
+    @for (item of loreLista; track item.id) {
+      <article
+        class="bg-zinc-900 border border-zinc-800 hover:border-zinc-700 rounded-xl p-5 transition flex flex-col justify-between"
+      >
+        <div>
+          <div class="flex items-center justify-between gap-2 mb-3">
+            <span class="text-xs font-semibold bg-zinc-800 text-zinc-300 px-2.5 py-1 rounded">
+              {{ item.categoria }}
+            </span>
+            <span class="font-mono text-sm font-bold text-red-500">
+              {{ item.ano }}
+            </span>
+          </div>
+
+          <h3 class="text-lg font-semibold text-white mb-2">
+            {{ item.titulo }}
+          </h3>
+
+          <p class="text-sm text-zinc-400 leading-relaxed">
+            {{ item.resumo }}
+          </p>
+        </div>
+      </article>
+    }
+  </div>
+</section>

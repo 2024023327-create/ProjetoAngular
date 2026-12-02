@@ -1,0 +1,81 @@
+<section>
+  <article class="bg-zinc-900 border border-zinc-800 rounded-xl p-6 sm:p-8 space-y-6">
+    <div>
+      <span
+        class="inline-block text-xs font-bold uppercase tracking-wider text-red-300 bg-red-600/20 border border-red-600/40 px-2.5 py-1 rounded"
+      >
+        Documentação Acadêmica
+      </span>
+      <h2 class="text-2xl font-bold text-white mt-3">
+        Relatório Técnico: The Biohazard Archive (TBA)
+      </h2>
+    </div>
+
+    <div class="space-y-2">
+      <h3 class="text-lg font-semibold text-white">1. Viés e Objetivo da Aplicação</h3>
+      <p class="text-sm text-zinc-300 leading-relaxed">
+        O <strong class="text-white">The Biohazard Archive (TBA)</strong> é uma aplicação web
+        desenvolvida com viés de catalogação enciclopédica e documental voltada ao universo da
+        franquia <em>Resident Evil</em>. Seu objetivo principal é centralizar eventos cronológicos
+        (lore), obras midiáticas oficiais e dossiês técnicos sobre armas bio-orgânicas e patógenos
+        em uma interface única, intuitiva e responsiva, operando como uma Single Page Application
+        (SPA) sem necessidade de recarregamento de página.
+      </p>
+    </div>
+
+    <div class="space-y-2">
+      <h3 class="text-lg font-semibold text-white">2. Arquitetura e Recursos dos Componentes</h3>
+      <ul class="list-disc pl-5 space-y-2.5 text-sm text-zinc-300 leading-relaxed">
+        <li>
+          <strong class="text-white">Navbar:</strong> Componente estrutural persistente que
+          implementa o menu de navegação utilizando as diretivas
+          <code class="text-red-400">routerLink</code> e
+          <code class="text-red-400">routerLinkActive</code> do Angular Router, permitindo alternar
+          entre as visões do sistema instantaneamente.
+        </li>
+        <li>
+          <strong class="text-white">MenuLore:</strong> Página inicial que apresenta a identidade
+          visual do projeto e renderiza dinamicamente os marcos históricos da lore a partir de um
+          arquivo estruturado (<code class="text-red-400">tba-dados.json</code>) por meio da
+          diretiva <code class="text-red-400">&#64;for</code>.
+        </li>
+        <li>
+          <strong class="text-white">Midias:</strong> Componente especializado na exibição
+          organizada de 4 obras canônicas (jogos e filme CGI), separando metadados como tipo de
+          mídia, ano de lançamento, protagonistas e sinopse.
+        </li>
+        <li>
+          <strong class="text-white">EdicaoArquivost:</strong> Componente responsável pelas quatro
+          operações de gerenciamento de dados (Create, Read, Update e Delete). Utiliza formulários
+          orientados a template (<code class="text-red-400">FormsModule</code> e
+          <code class="text-red-400">[(ngModel)]</code>) com validação de campos obrigatórios,
+          alternância dinâmica entre modo de criação e edição e atualização imediata da listagem.
+        </li>
+        <li>
+          <strong class="text-white">TbaService (Gerenciamento de Estado):</strong> Serviço
+          injetável que centraliza a regra de negócio e o estado reativo da aplicação utilizando
+          <strong class="text-white">Angular Signals</strong> (<code class="text-red-400"
+            >signal</code
+          >, <code class="text-red-400">update</code> e <code class="text-red-400">set</code>),
+          sincronizando automaticamente as alterações com o
+          <code class="text-red-400">localStorage</code> do navegador.
+        </li>
+      </ul>
+    </div>
+
+    <div class="space-y-2">
+      <h3 class="text-lg font-semibold text-white">
+        3. Elementos de Interface e Organização Visual
+      </h3>
+      <p class="text-sm text-zinc-300 leading-relaxed">
+        A estilização foi construída com <strong class="text-white">Tailwind CSS</strong> adotando
+        tema escuro de alto contraste com acentos em vermelho carmesim, alinhado à estética de
+        arquivos laboratoriais e de investigação. Os dados são organizados em cartões responsivos
+        com hierarquia tipográfica clara, badges semânticos por nível de ameaça e campos de
+        formulário tipados (<code class="text-red-400">&lt;input&gt;</code>,
+        <code class="text-red-400">&lt;select&gt;</code> e
+        <code class="text-red-400">&lt;textarea&gt;</code>).
+      </p>
+    </div>
+  </article>
+</section>

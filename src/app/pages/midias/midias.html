@@ -1,0 +1,39 @@
+<section>
+  <div class="mb-6">
+    <h2 class="text-2xl font-bold text-white">Catálogo de Mídias Selecionadas</h2>
+    <p class="text-sm text-zinc-400 mt-1">
+      Obras essenciais carregadas a partir do arquivo estruturado
+      <code class="text-red-400">tba-dados.json</code>.
+    </p>
+  </div>
+
+  <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
+    @for (midia of midiasLista; track midia.id) {
+      <article
+        class="bg-zinc-900 border border-zinc-800 hover:border-red-600/40 rounded-xl p-5 transition"
+      >
+        <div class="flex items-center justify-between gap-2 mb-3">
+          <span class="text-xs font-semibold bg-zinc-800 text-zinc-300 px-2.5 py-1 rounded">
+            {{ midia.tipo }}
+          </span>
+          <span class="font-mono text-sm font-bold text-red-500">
+            {{ midia.lancamento }}
+          </span>
+        </div>
+
+        <h3 class="text-lg font-bold text-white mb-1.5">
+          {{ midia.titulo }}
+        </h3>
+
+        <p class="text-xs text-zinc-300 mb-3">
+          <span class="text-zinc-500 font-semibold uppercase">Protagonistas:</span>
+          {{ midia.protagonistas }}
+        </p>
+
+        <p class="text-sm text-zinc-400 leading-relaxed">
+          {{ midia.sinopse }}
+        </p>
+      </article>
+    }
+  </div>
+</section>

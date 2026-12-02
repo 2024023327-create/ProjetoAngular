@@ -1,0 +1,89 @@
+{
+  "lore": [
+    {
+      "id": 1,
+      "titulo": "A Descoberta do Vírus Progenitor",
+      "ano": "1966",
+      "categoria": "Origem Viral",
+      "resumo": "Oswall E. Spencer, Edward Ashford e James Marcus isolam o Vírus Progenitor a partir da flor Stairway of the Sun na África Ocidental, fundando a Umbrella Corporation logo em seguida."
+    },
+    {
+      "id": 2,
+      "titulo": "O Incidente da Mansão Spencer",
+      "ano": "1998",
+      "categoria": "Surto Biológico",
+      "resumo": "Um vazamento do Vírus-T no laboratório subterrâneo Arklay contamina a equipe de pesquisa. As equipes Bravo e Alpha dos S.T.A.R.S. são enviadas para investigar os assassinatos canibais na floresta."
+    },
+    {
+      "id": 3,
+      "titulo": "A Destruição de Raccoon City",
+      "ano": "1998",
+      "categoria": "Colapso Urbano",
+      "resumo": "Após a contaminação da rede de água pelo Vírus-T e a disputa pelo Vírus-G de William Birkin, toda a cidade entra em colapso. O governo dos EUA autoriza a Operação Esterilização para erradicar a ameaça."
+    },
+    {
+      "id": 4,
+      "titulo": "O Culto Los Iluminados e Las Plagas",
+      "ano": "2004",
+      "categoria": "Parasitologia",
+      "resumo": "Em uma região rural da Espanha, Osmund Saddler ressuscita organismos parasitários antigos capazes de controlar o sistema nervoso central sem destruir a inteligência tática do hospedeiro."
+    }
+  ],
+  "midias": [
+    {
+      "id": 1,
+      "titulo": "Resident Evil 2 (Remake)",
+      "tipo": "Jogo Principal",
+      "lancamento": "2019",
+      "protagonistas": "Leon S. Kennedy e Claire Redfield",
+      "sinopse": "Acompanha o primeiro dia de Leon como policial novato e a busca de Claire por seu irmão Chris em meio ao caos da Delegacia de Raccoon City (R.P.D.)."
+    },
+    {
+      "id": 2,
+      "titulo": "Resident Evil 4 (Remake)",
+      "tipo": "Jogo Principal",
+      "lancamento": "2023",
+      "protagonistas": "Leon S. Kennedy e Ashley Graham",
+      "sinopse": "Seis anos após Raccoon City, o agente federal Leon é enviado a um vilarejo europeu isolado para resgatar a filha sequestrada do presidente dos Estados Unidos."
+    },
+    {
+      "id": 3,
+      "titulo": "Resident Evil: Condenação (Damnation)",
+      "tipo": "Filme CGI Canônico",
+      "lancamento": "2012",
+      "protagonistas": "Leon S. Kennedy e Ada Wong",
+      "sinopse": "Durante uma guerra civil na República Eslava Oriental, armas bio-orgânicas (Lickers e Tyrants) são empregadas como armamento bélico no campo de batalha."
+    },
+    {
+      "id": 4,
+      "titulo": "Resident Evil: Requiem",
+      "tipo": "Jogo Principal",
+      "lancamento": "2026",
+      "protagonistas": "Grace Ashcroft",
+      "sinopse": "Novo capítulo da cronologia oficial que retorna às ruínas e segredos remanescentes do incidente de Raccoon City sob a ótica investigativa do FBI."
+    }
+  ],
+  "arquivosIniciais": [
+    {
+      "id": 101,
+      "titulo": "Relatório de Campo: Nemesis-T Type",
+      "categoria": "B.O.W.",
+      "nivelAmeaca": "Crítico",
+      "descricao": "Arma bio-orgânica experimental da Umbrella Europa equipada com parasita NE-Alpha. Programada exclusivamente para eliminar membros remanescentes dos S.T.A.R.S."
+    },
+    {
+      "id": 102,
+      "titulo": "Amostra Viral: G-Virus (Estágio 3)",
+      "categoria": "Vírus/Patógeno",
+      "nivelAmeaca": "Alto",
+      "descricao": "Patógeno desenvolvido por William Birkin no laboratório NEST. Causa mutação celular contínua e instável mesmo após trauma fatal no hospedeiro."
+    },
+    {
+      "id": 103,
+      "titulo": "Protocolo de Contenção B.S.A.A.",
+      "categoria": "Organização",
+      "nivelAmeaca": "Médio",
+      "descricao": "Diretrizes padrão de quarentena e neutralização de agentes bioterroristas aplicadas pela Aliança de Avaliação de Segurança contra Bioterrorismo."
+    }
+  ]
+}
