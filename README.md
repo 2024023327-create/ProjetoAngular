@@ -17,14 +17,14 @@ O projeto funciona 100% no front-end, consumindo dados estruturados a partir de 
 
 ## 🧭 Rotas da Aplicação
 
-A navegação entre páginas ocorre sem recarregamento do navegador através do `RouterOutlet` e do menu persistente (`NavbarComponent`):
+A navegação entre páginas ocorre sem recarregamento do navegador através do `RouterOutlet` e do menu persistente (`Navbar`):
 
 | Rota | Componente | Descrição |
 | :--- | :--- | :--- |
-| `/lore` | `HomeLoreComponent` | Página inicial com apresentação do sistema e marcos históricos da cronologia carregados via JSON. |
-| `/midias` | `MidiasComponent` | Catálogo com 4 obras selecionadas (jogos principais e filme CGI), exibindo ano, protagonistas e sinopse. |
-| `/arquivos` | `CrudArquivosComponent` | Painel interativo de gerenciamento de dossiês confidenciais com operações completas de CRUD. |
-| `/relatorio` | `RelatorioComponent` | Relatório técnico integrado detalhando o viés da aplicação, arquitetura dos componentes e interface. |
+| `/lore` | `MenuLore` | Página inicial com apresentação do sistema e marcos históricos da cronologia carregados via JSON. |
+| `/midias` | `Midias` | Catálogo com 4 obras selecionadas (jogos principais e filme CGI), exibindo ano, protagonistas e sinopse. |
+| `/arquivos` | `CrudArquivos` | Painel interativo de gerenciamento de dossiês confidenciais com operações completas de CRUD. |
+| `/relatorio` | `Relatorio` | Relatório técnico integrado detalhando o viés da aplicação, arquitetura dos componentes e interface. |
 
 ---
 
@@ -50,8 +50,8 @@ src/app/
 ├── models/
 │   └── tba.model.ts            # Interfaces TypeScript (LoreItem, MidiaItem, ArquivoRegistro)
 ├── pages/
-│   ├── crud-arquivos/          # Tela de cadastro, listagem, edição e exclusão (CRUD)
-│   ├── home-lore/              # Tela inicial e linha do tempo da lore
+│   ├── edicao-arquivos/          # Tela de cadastro, listagem, edição e exclusão (CRUD)
+│   ├── menu-lore/              # Tela inicial e linha do tempo da lore
 │   ├── midias/                 # Catálogo das 4 mídias selecionadas
 │   └── relatorio/              # Documentação técnica integrada
 ├── services/
