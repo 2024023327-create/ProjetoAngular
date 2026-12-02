@@ -23,7 +23,7 @@ A navegação entre páginas ocorre sem recarregamento do navegador através do 
 | :--- | :--- | :--- |
 | `/lore` | `MenuLore` | Página inicial com apresentação do sistema e marcos históricos da cronologia carregados via JSON. |
 | `/midias` | `Midias` | Catálogo com 4 obras selecionadas (jogos principais e filme CGI), exibindo ano, protagonistas e sinopse. |
-| `/arquivos` | `CrudArquivos` | Painel interativo de gerenciamento de dossiês confidenciais com operações completas de CRUD. |
+| `/arquivos` | `EdicaoArquivos` | Painel interativo de gerenciamento de dossiês confidenciais com operações completas de CRUD. |
 | `/relatorio` | `Relatorio` | Relatório técnico integrado detalhando o viés da aplicação, arquitetura dos componentes e interface. |
 
 ---
